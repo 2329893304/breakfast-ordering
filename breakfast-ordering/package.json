@@ -1,0 +1,12 @@
+{
+  "name": "breakfast-ordering",
+  "version": "1.0.0",
+  "description": "元气早餐点餐系统",
+  "scripts": {
+    "dev": "concurrently -n server,client -c blue,green \"npm run dev --prefix server\" \"npm run dev --prefix client\"",
+    "install:all": "npm install && cd server && npm install && cd ../client && npm install"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
